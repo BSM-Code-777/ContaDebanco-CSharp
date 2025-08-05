@@ -1,0 +1,31 @@
+C:\Users\bruno\OneDrive\Área de Trabalho\conta_de_banco\conta_de_banco\bin\Debug\conta_de_banco.exe.config
+C:\Users\bruno\OneDrive\Área de Trabalho\conta_de_banco\conta_de_banco\bin\Debug\conta_de_banco.exe
+C:\Users\bruno\OneDrive\Área de Trabalho\conta_de_banco\conta_de_banco\bin\Debug\conta_de_banco.pdb
+C:\Users\bruno\OneDrive\Área de Trabalho\conta_de_banco\conta_de_banco\obj\Debug\conta_de_banco.csproj.AssemblyReference.cache
+C:\Users\bruno\OneDrive\Área de Trabalho\conta_de_banco\conta_de_banco\obj\Debug\conta_de_banco.csproj.SuggestedBindingRedirects.cache
+C:\Users\bruno\OneDrive\Área de Trabalho\conta_de_banco\conta_de_banco\obj\Debug\conta_de_banco.csproj.CoreCompileInputs.cache
+C:\Users\bruno\OneDrive\Área de Trabalho\conta_de_banco\conta_de_banco\obj\Debug\conta_de_banco.exe
+C:\Users\bruno\OneDrive\Área de Trabalho\conta_de_banco\conta_de_banco\obj\Debug\conta_de_banco.pdb
+C:\Users\noite.cetafaju\Downloads\conta_de_banco\conta_de_banco\bin\Debug\conta_de_banco.exe.config
+C:\Users\noite.cetafaju\Downloads\conta_de_banco\conta_de_banco\bin\Debug\conta_de_banco.exe
+C:\Users\noite.cetafaju\Downloads\conta_de_banco\conta_de_banco\bin\Debug\conta_de_banco.pdb
+C:\Users\noite.cetafaju\Downloads\conta_de_banco\conta_de_banco\obj\Debug\conta_de_banco.csproj.AssemblyReference.cache
+C:\Users\noite.cetafaju\Downloads\conta_de_banco\conta_de_banco\obj\Debug\conta_de_banco.csproj.CoreCompileInputs.cache
+C:\Users\noite.cetafaju\Downloads\conta_de_banco\conta_de_banco\obj\Debug\conta_de_banco.exe
+C:\Users\noite.cetafaju\Downloads\conta_de_banco\conta_de_banco\obj\Debug\conta_de_banco.pdb
+C:\Users\bruno\Downloads\conta_de_banco\conta_de_banco\bin\Debug\conta_de_banco.exe.config
+C:\Users\bruno\Downloads\conta_de_banco\conta_de_banco\bin\Debug\conta_de_banco.exe
+C:\Users\bruno\Downloads\conta_de_banco\conta_de_banco\bin\Debug\conta_de_banco.pdb
+C:\Users\bruno\Downloads\conta_de_banco\conta_de_banco\obj\Debug\conta_de_banco.csproj.AssemblyReference.cache
+C:\Users\bruno\Downloads\conta_de_banco\conta_de_banco\obj\Debug\conta_de_banco.csproj.SuggestedBindingRedirects.cache
+C:\Users\bruno\Downloads\conta_de_banco\conta_de_banco\obj\Debug\conta_de_banco.csproj.CoreCompileInputs.cache
+C:\Users\bruno\Downloads\conta_de_banco\conta_de_banco\obj\Debug\conta_de_banco.exe
+C:\Users\bruno\Downloads\conta_de_banco\conta_de_banco\obj\Debug\conta_de_banco.pdb
+C:\Users\bruno\OneDrive\Área de Trabalho\CSharp\02 - conta_de_banco\conta_de_banco\bin\Debug\conta_de_banco.exe.config
+C:\Users\bruno\OneDrive\Área de Trabalho\CSharp\02 - conta_de_banco\conta_de_banco\bin\Debug\conta_de_banco.exe
+C:\Users\bruno\OneDrive\Área de Trabalho\CSharp\02 - conta_de_banco\conta_de_banco\bin\Debug\conta_de_banco.pdb
+C:\Users\bruno\OneDrive\Área de Trabalho\CSharp\02 - conta_de_banco\conta_de_banco\obj\Debug\conta_de_banco.csproj.AssemblyReference.cache
+C:\Users\bruno\OneDrive\Área de Trabalho\CSharp\02 - conta_de_banco\conta_de_banco\obj\Debug\conta_de_banco.exe.config
+C:\Users\bruno\OneDrive\Área de Trabalho\CSharp\02 - conta_de_banco\conta_de_banco\obj\Debug\conta_de_banco.csproj.CoreCompileInputs.cache
+C:\Users\bruno\OneDrive\Área de Trabalho\CSharp\02 - conta_de_banco\conta_de_banco\obj\Debug\conta_de_banco.exe
+C:\Users\bruno\OneDrive\Área de Trabalho\CSharp\02 - conta_de_banco\conta_de_banco\obj\Debug\conta_de_banco.pdb
